@@ -1,0 +1,44 @@
+---
+title: "The tent map part 1: implementation"
+date: 2023-06-13T14:57:58-05:00
+draft: true
+---
+{{< katex >}}
+The tent map is a simple-to-implement example of a dynamical system with chaotic behavior, which makes it great as a toy example to mess with in code. The equation, here taken from Wikipedia, can be written either all as one or piecewise:
+
+$$f_\mu(x) = \mu \min(x, 1-x)$$
+
+$$f_\mu(x) = \begin{cases}
+\mu x & \text{if }x < \frac{1}{2} \newline
+\mu(1-x) & \text{if }x \geq \frac{1}{2}
+\end{cases}$$
+
+The tent map is an example of a dynamical system which evolves by *repeatedly applying a function.* We set a starting point \\(x_0\\), apply \\(f_\mu\\) to it over and over, and study the sequence \\([x_n]\\) the process generates. Each element \\(x_k\\) of that system is equal to applying \\(f_\mu\\) a number of \\(k\\) times to \\(x\\), so the sequence looks like $$[x_n] = [x_0, f_\mu(x_0), f_\mu(f_\mu(x_0)), \dots]$$
+
+Thinking of the indices in the sequence as timesteps, we've defined a *discrete-time dynamical system* from a starting value \\(x_0\\) with an *evolution function* \\(f_\mu\\). (Technically, to be an evolution function, it takes time as a parameter as well; we're just not using it.) This sequence may be more familiar as a recurrence relation where \\(x_{n+1} = f_\mu(x_n)\\), or could be interpreted as a discrete-time Markov chain. The nice thing about math is that all of those interpretations are correct, which expands our toolbox and the questions we can explore. 
+
+To have a dynamical system this way, we need a phase space to track points in; additionally, it's convenient if that phase space is bounded and if the points inside it are bounded to the space. That way, we can track how points evolve within a set space and not worry about a sequence falling outside of that space into undefined territory after some number of iterations. That desired bound is done here by restricting the points we put in to \\(x\in [0, 1]\\) and restricting our dynamical parameter to \\(\mu\in (0, 2]\\), so the function maps the unit interval to itself.
+
+So how do we simulate a discrete-time dynamical system using the tent map? Pretty easily:
+{{< highlight python >}}
+import numpy as np
+
+def tent_map_seq(start, n=100, mu=2):
+    tent_map = lambda x: np.amin([x, 1-x]) * mu
+    arr = np.zeros(n)
+    arr[0] = start
+    for i in range(n-1):
+        arr[i+1] = tent_map(arr[i])
+    return arr
+{{< /highlight >}}
+The actual evolution function is expressed inside the lambda, and for the rest of it we sweep through an array with the desired length and build up the sequence, writing it into the array. We could do this even quicker by changing our lambda into a binary function and doing a scanleft:
+{{< highlight python >}}
+import numpy as np
+
+def tent_map_seq(start, n=100, mu=2):
+    tent_map = lambda t, x: np.amin([x, 1-x]) * mu
+    return np.array([start] +
+        [start := tent_map(t, start) for t in range(n-1)])
+{{< /highlight >}}
+
+Now that we have a working implementation, we can 
