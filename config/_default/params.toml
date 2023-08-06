@@ -46,12 +46,12 @@ enableCodeCopy = false
   showTableOfContents = true
   showTaxonomies = false
   showWordCount = true
-  showComments = false
-  # sharingLinks = ["facebook", "twitter", "mastodon", "pinterest", "reddit", "linkedin", "email"]
+  showComments = false # need to provide your own partial; see Congo docs
+  sharingLinks = ["facebook", "twitter", "mastodon",  "reddit", "linkedin", "email"] # look kinda ugly ngl
 
 [list]
-  showBreadcrumbs = false
-  showSummary = false
+  showBreadcrumbs = true
+  showSummary = true
   showTableOfContents = false
   showTaxonomies = false
   groupByYear = true

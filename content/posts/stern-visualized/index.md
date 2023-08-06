@@ -25,4 +25,4 @@ The Stern sequence has been around since 1858 and has been studied and written a
 For every pair of two relatively prime numbers \\([a,b]\\), there exists a unique number \\(n\\) such that \\([S_n, S_{n+1}] = [a, b]\\).
 {{< /alert >}}
 
-There's two proofs available (here). This lemma gets us almost the entire way there; 
+There's two proofs available (here). This lemma gets us almost the entire way there, since any rational number is just a pair of relatively prime numbers \\(p/q\\).

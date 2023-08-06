@@ -1,6 +1,7 @@
 ---
 title: "The tent map part 1: implementation"
 date: 2023-06-13T14:57:58-05:00
+summary: Entering the world of chaotic systems, in four lines of code
 draft: true
 ---
 {{< katex >}}
@@ -15,7 +16,7 @@ $$f_\mu(x) = \begin{cases}
 
 The tent map is an example of a dynamical system which evolves by *repeatedly applying a function.* We set a starting point \\(x_0\\), apply \\(f_\mu\\) to it over and over, and study the sequence \\([x_n]\\) the process generates. Each element \\(x_k\\) of that system is equal to applying \\(f_\mu\\) a number of \\(k\\) times to \\(x\\), so the sequence looks like $$[x_n] = [x_0, f_\mu(x_0), f_\mu(f_\mu(x_0)), \dots]$$
 
-Thinking of the indices in the sequence as timesteps, we've defined a *discrete-time dynamical system* from a starting value \\(x_0\\) with an *evolution function* \\(f_\mu\\). (Technically, to be an evolution function, it takes time as a parameter as well; we're just not using it.) This sequence may be more familiar as a recurrence relation where \\(x_{n+1} = f_\mu(x_n)\\), or could be interpreted as a discrete-time Markov chain. The nice thing about math is that all of those interpretations are correct, which expands our toolbox and the questions we can explore. 
+Thinking of the indices in the sequence as timesteps, we've defined a *discrete-time dynamical system* from a starting value \\(x_0\\) with an *evolution function* \\(f_\mu\\). (Technically, to be an evolution function, it takes time as a parameter as well; we're just not using it.) This sequence may be more familiar as a recurrence relation where \\(x_{n+1} = f_\mu(x_n)\\), or could be interpreted as a discrete-time Markov chain. The great thing about math is that all of those interpretations are correct, which expands our toolbox and the questions we can explore. 
 
 To have a dynamical system this way, we need a phase space to track points in; additionally, it's convenient if that phase space is bounded and if the points inside it are bounded to the space. That way, we can track how points evolve within a set space and not worry about a sequence falling outside of that space into undefined territory after some number of iterations. That desired bound is done here by restricting the points we put in to \\(x\in [0, 1]\\) and restricting our dynamical parameter to \\(\mu\in (0, 2]\\), so the function maps the unit interval to itself.
 
@@ -41,4 +42,4 @@ def tent_map_seq(start, n=100, mu=2):
         [start := tent_map(t, start) for t in range(n-1)])
 {{< /highlight >}}
 
-Now that we have a working implementation, we can 
+Now that we have a working implementation (in four lines, no less!), we can start exploring its dynamics---wait a minute, who said this actually works? It's fast, and it does match up with the definition, but recall that the tent map has chaotic behavior, which means that by definition it is *highly sensitive to initial conditions.*
