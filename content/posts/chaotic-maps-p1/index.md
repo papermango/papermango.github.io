@@ -3,8 +3,19 @@ title: "The tent map part 1: implementation"
 date: 2023-06-13T14:57:58-05:00
 summary: Entering the world of chaotic systems, in four lines of code
 draft: true
+
+categories:
+- Experiments
+
+tags:
+- Dynamical Systems
+- Python
+- Jupyter
 ---
 {{< katex >}}
+
+## Background
+
 The tent map is a simple-to-implement example of a dynamical system with chaotic behavior, which makes it great as a toy example to mess with in code. The equation, here taken from Wikipedia, can be written either all as one or piecewise:
 
 $$f_\mu(x) = \mu \min(x, 1-x)$$
