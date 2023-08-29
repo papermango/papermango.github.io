@@ -31,6 +31,8 @@ Thinking of the indices in the sequence as timesteps, we've defined a *discrete-
 
 To have a dynamical system this way, we need a phase space to track points in; additionally, it's convenient if that phase space is bounded and if the points inside it are bounded to the space. That way, we can track how points evolve within a set space and not worry about a sequence falling outside of that space into undefined territory after some number of iterations. That desired bound is done here by restricting the points we put in to \\(x\in [0, 1]\\) and restricting our dynamical parameter to \\(\mu\in (0, 2]\\), so the function maps the unit interval to itself.
 
+## Naive coding approach
+
 So how do we simulate a discrete-time dynamical system using the tent map? Pretty easily:
 {{< highlight python >}}
 import numpy as np
@@ -53,4 +55,10 @@ def tent_map_seq(start, n=100, mu=2):
         [start := tent_map(t, start) for t in range(n-1)])
 {{< /highlight >}}
 
-Now that we have a working implementation (in four lines, no less!), we can start exploring its dynamics---wait a minute, who said this actually works? It's fast, and it does match up with the definition, but recall that the tent map has chaotic behavior, which means that by definition it is *highly sensitive to initial conditions.*
+Now that we have a working implementation (in four lines, no less!), we can start exploring its dynamics---wait a minute, who said this actually works? It's fast, and it does match up with the definition, but recall that the tent map has chaotic behavior, which means that by definition it is *highly sensitive to initial conditions.* So this is only guaranteed to work if we have *infinite precision* on our calculations. Indeed, we can make a graph showing the evolution of the tent map for a range of input values, and if we make one with this code, this happens:
+
+![Graph of the tent map sequence, showing all inputs rapidly converging to zero](broken_floating_point.png "The colors represent the value: purple is 0, yellow is 1, and everything else is in between.")
+
+Every input value becomes zero after only about 55 to 60 steps at max. If any value hit 1, that would make sense: 1 maps to 0, and 0 maps to itself. (In other words, 0 is a *fixed point* of the system.) But 0.4 shouldn't ever hit zero; it should repeat in the cycle [0.4 -> 0.8 -> 0.4...] forever. (In fact, setting \\(\mu = 2\\) is a particularly nice example, since it can be shown that every rational point has periodic behavior over a sufficiently long period of time. Sufficiently long enough that if we go fine enough, it'll look random in the amount of steps ran.)
+
+At first, I didn't realize a lack of precision would be an issue. But, after I ran the graph for the first time and this image came up, it reminded me of the issues I had on a past research project where roots of polynomials seemed to disappear. Floating-point error, in that case, was messing with Mathematica's root-finding algorithm, and here, it was introducing small errors that compounded to erase long-term behavior.

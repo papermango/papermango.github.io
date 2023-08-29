@@ -47,12 +47,25 @@
 # The footer menu is displayed at the bottom of the page, just before
 # the copyright notice. Configure as per the main menu above.
 
-[[footer]]
-  name = "Categories"
-  pageRef = "categories"
-  weight = 20
+# [[footer]]
+#   name = "Categories"
+#   pageRef = "categories"
+#   weight = 20
 
+# would be nice if there was a way to automate adding more categories,
+# but for now, this lets you limit your categories to what matters
+
+[[footer]]
+    name = "Coffee"
+    pageRef = "categories/coffee"
+    weight = 20
+
+[[footer]]
+    name = "Experiments"
+    pageRef = "categories/experiments"
+    weight = 30
+  
 [[footer]]
   name = "Tags"
   pageRef = "tags"
-  weight = 30
+  weight = 99

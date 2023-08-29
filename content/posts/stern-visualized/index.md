@@ -2,6 +2,7 @@
 title: "Stern sequence visualized"
 date: 2023-03-21T22:20:07-05:00
 draft: true
+summary: "A different way to count (and order) the rationals"
 ---
 
 <!-- Note: create a better thumbnail and better pictures later -->
