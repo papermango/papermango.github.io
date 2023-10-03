@@ -13,7 +13,7 @@
 [[main]]
   name = "Projects"
   pageRef = "projects"
-  weight = 5
+  weight = 15
 
 [[main]]
   name = "Blog"
@@ -23,7 +23,12 @@
 [[main]]
   name = "About"
   pageRef = "about"
-  weight = 15
+  weight = 5
+
+[[main]]
+  name = "Talks"
+  pageRef = "talks"
+  weight = 20  
 
 # uncomment later
 # categories are useful but imo make more sense as footer content
