@@ -1,0 +1,25 @@
+/* Custom CSS formatting goes here */
+
+/* Load Source Serif */
+@font-face {
+    font-family: "Source Serif";
+    font-style: normal;
+    font-display: swap;
+    src:
+      local("Source Serif 4"),
+      url("../SourceSerif4-Regular.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Source Serif";
+    font-style: italic;
+    font-display: swap;
+    src:
+      local("Source Serif 4"),
+      url("../SourceSerif4-Italic.ttf") format("truetype");
+}
+
+p {
+    font-family: "Source Serif";
+    font-size: 16px;
+}
