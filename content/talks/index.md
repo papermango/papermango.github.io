@@ -13,6 +13,12 @@ MATRIX talk attendees, please fill out the form below! This will help us tune fu
 Tell us about your mathematical background
 {{< /button >}}
 
+### *Unique Factorization in Domains,* by Jihong Cai [[notes]](./Notes_Prime_Factorization.pdf)
+
+{{< detail-tag "**Abstract**" >}}
+This is part 3 in a series for MATRIX on modern abstract algebra. We cover the idea of unique factorization, what domains are, and what the question of unique factorization means both in the integers and outside the integers.
+{{< /detail-tag >}}
+
 ### *Twists, Turns, And Topology: A Journey From Bridges To Algebraic Wonders,* with Jihong Cai [[notes]](./Notes_MATRIX_Intro_Alg_Top.pdf)
 
 {{< detail-tag "**Abstract**" >}}
