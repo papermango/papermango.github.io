@@ -8,7 +8,7 @@ showReadingTime: false
 showTableOfContents: true
 ---
 
-MATRIX talk attendees, please fill out the form below! This will help us tune future talks to your experience and comfort level.
+MATRIX talk attendees, please fill out the form below! This will help us tune future talks to your experience and comfort level. (Also, if you have any suggestions for future talks, put them in the suggestions box!)
 {{< button href="https://forms.gle/anfxFgz7CGzLrhrB9" target="other" >}}
 Tell us about your mathematical background
 {{< /button >}}
@@ -19,7 +19,7 @@ Tell us about your mathematical background
 This is part 4 in a series for MATRIX on modern abstract algebra. The overarching purpose of this talk is to introduce basic functional analysis. To do so, we cover the concepts of undergraduate linear algebra and demonstrate that every concept fails in some way when applied to vector spaces with infinite dimensions. Functional analysis is the toolkit to handle vector spaces of infinite dimension, and we motivate this as well with an example of an infinite-dimensional vector space, then cover some of the tools functional analysis uses.
 {{< /detail-tag >}}
 
-### *Unique Factorization in Domains,* by Jihong Cai [[notes]](./Notes_Prime_Factorization.pdf)
+### *Unique Factorization in Domains,* with Jihong Cai [[notes]](./Notes_Prime_Factorization.pdf)
 
 {{< detail-tag "**Abstract**" >}}
 This is part 3 in a series for MATRIX on modern abstract algebra. We cover the idea of unique factorization, what domains are, and what the question of unique factorization means both in the integers and outside the integers.
