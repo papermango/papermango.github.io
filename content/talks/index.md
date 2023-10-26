@@ -13,7 +13,7 @@ MATRIX talk attendees, please fill out the form below! This will help us tune fu
 Tell us about your mathematical background
 {{< /button >}}
 
-### *All the Ways Linear Algebra Fails in Infinite Dimensions,* with Jihong Cai [[notes]](./Notes_MATRIX_Machine_Learning.pdf)
+### *What it Means for a Machine to Learn,* with Jihong Cai [[notes]](./Notes_MATRIX_Machine_Learning.pdf)
 {{< detail-tag "**Abstract**">}}
 This is part 5 in a series for MATRIX on modern theoretical mathematics. This talk is a summary of many of the topics covered in the MATH 490: Mathematics of Machine Learning course at UIUC taught by Prof. Kirkpatrick. We cover PAC-learnability, the no-free-lunch theorem, VC-dimension, and apply VC-dimension to threshold functions, halfspaces, and decision trees.
 {{< /detail-tag >}}
