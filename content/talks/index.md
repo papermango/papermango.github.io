@@ -18,10 +18,6 @@ Tell us about your mathematical background
 This is part 5 in a series for MATRIX on modern theoretical mathematics. This talk is a summary of many of the topics covered in the MATH 490: Mathematics of Machine Learning course at UIUC taught by Prof. Kirkpatrick. We cover PAC-learnability, the no-free-lunch theorem, VC-dimension, and apply VC-dimension to threshold functions, halfspaces, and decision trees.
 {{< /detail-tag >}}
 
-{{< detail-tag "**Abstract**" >}}
-This is part 4 in a series for MATRIX on modern abstract algebra. The overarching purpose of this talk is to introduce basic functional analysis. To do so, we cover the concepts of undergraduate linear algebra and demonstrate that every concept fails in some way when applied to vector spaces with infinite dimensions. Functional analysis is the toolkit to handle vector spaces of infinite dimension, and we motivate this as well with an example of an infinite-dimensional vector space, then cover some of the tools functional analysis uses.
-{{< /detail-tag >}}
-
 ### *All the Ways Linear Algebra Fails in Infinite Dimensions,* with Jihong Cai [[notes]](./Notes_MATRIX_Functional_Analysis.pdf)
 
 {{< detail-tag "**Abstract**" >}}
