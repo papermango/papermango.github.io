@@ -1,6 +1,6 @@
 ---
 title: "A cyclic tag system in Haskell"
-date: 2023-11-11T13:00:00-05:00
+date: 2023-11-10T13:00:00-05:00
 draft: false
 summary: "A Turing-complete system, but in a lot more letters"
 
