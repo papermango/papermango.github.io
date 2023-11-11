@@ -54,7 +54,7 @@ Tag systems generalize this idea to removing any number of elements from the fro
 
 ## Implementation
 
-Implementing a cyclic tag system requires two data structures: a looping list of lists for the productions, and a linked list for the register. The default Haskell list is a singly linked list, so concatenation is \\(O(n)\\)[^2]; there are difference lists, which provide \\(O(1)\\) concatenation but [non-constant head access](https://cstheory.stackexchange.com/a/2442).
+Implementing a cyclic tag system requires two data structures: a looping list of lists for the productions, and a linked list for the register. The default Haskell list is a singly linked list, so concatenation is \\(O(n)\\)[^3]; there are difference lists, which provide \\(O(1)\\) concatenation but [non-constant head access](https://cstheory.stackexchange.com/a/2442).
 
 Ideally, we'd just use a circular linked list for the productions and a custom singly linked list for the register with an additional pointer to the tail. This would make concatenation \\(O(1)\\); unfortunately, we can't work directly with dynamic memory in Haskell like we could in C++, so I went with a naive implementation.
 

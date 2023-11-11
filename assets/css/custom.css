@@ -7,7 +7,7 @@
     font-display: swap;
     src:
       local("Source Serif 4"),
-      url("../SourceSerif4-Regular.ttf") format("truetype");
+      url("../fonts/SourceSerif4-Regular.ttf") format("truetype");
 }
 
 @font-face {
@@ -16,14 +16,53 @@
     font-display: swap;
     src:
       local("Source Serif 4"),
-      url("../SourceSerif4-Italic.ttf") format("truetype");
+      url("../fonts/SourceSerif4-Italic.ttf") format("truetype");
+}
+
+/* Load Source Sans */
+@font-face {
+  font-family: "Source Sans";
+  font-style: normal;
+  font-display: swap;
+  src:
+    local("Source Sans 3"),
+    url("../fonts/SourceSans3-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Source Sans";
+  font-style: italic;
+  font-display: swap;
+  src:
+    local("Source Sans 3"),
+    url("../fonts/SourceSans3-Italic.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Source Sans Head";
+  font-style: normal;
+  font-display: swap;
+  src:
+    url("../fonts/SourceSans3-SemiBold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Source Sans Head";
+  font-style: italic;
+  font-display: swap;
+  src:
+    url("../fonts/SourceSans3-SemiBoldItalic.ttf") format("truetype");
 }
 
 p, .prose, details {
     font-family: "Source Serif";
-    font-size: 16px;
+    font-size: 17px;
 }
 
-h3 {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+h1, h2, h3 {
+  font-family: "Source Sans Head", 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+  font-family: "Source Sans", 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
