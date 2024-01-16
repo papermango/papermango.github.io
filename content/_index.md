@@ -8,8 +8,4 @@ Heya! I'm Parth Deshmukh, a math, origami, and coffee nerd. Check out my [Blog](
 
 
 ### What I'm reading:
-*The Signal and the Noise* by Nate Silver
-
 *Quantum Computing since Democritus* by Scott Aaronson
-
-*All the Beauty in the World: the Metropolitan Museum of Art and Me* by Patrick Bringley
