@@ -2,7 +2,7 @@
 title: "Analysing cyclic tag systems with machine learning, part 1"
 date: 2024-01-22T13:50:32-06:00
 summary: "Learning PyTorch with a basic neural network"
-draft: true
+draft: false
 ---
 
 This post was meant to come after a part 2 post to my [last post](../cyclictagsystems) which would have detailed the development process for my cyclic tag system simulator, which I moved to its own [GitHub](https://github.com/papermango/cyts) and named `cyts.` That post ended up taking far longer than expected, so this is coming first.
