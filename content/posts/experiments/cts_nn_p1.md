@@ -19,7 +19,7 @@ This post was meant to come after a part 2 post to my [last post](../cyclictagsy
 
 As I explain in the [project page here](../../../projects/cyts/#data-driven-cyclic-tag-system-analysis), I want to find heuristics to estimate whether a cyclic tag system halts or not. This is essentially approximating the halting problem for a finite set of programs. Specifically using neural networks is largely a tool for me to learn neural networks, but I also realized that nonlinearity may be required in tackling this problem. To see why, it's helpful to graph the data:
 
-![Plot showing which systems did not halt, organized by production and color-coded](../cts_nn_p1_img1.png "The darker the dot, the more inputs on which the cyclic tag system specified by the two productions halted.")
+![Plot showing which systems did not halt, organized by production and color-coded](img/cts_nn_p1_img1.png "The darker the dot, the more inputs on which the cyclic tag system specified by the two productions halted.")
 
 Notice how on production 8 (corresponding to 000), almost no tag system does not halt. Similarly, no tag system does not halt when both productions are 6 or less, which corresponds to the following production rules:
 

@@ -15,7 +15,7 @@ title = "Papers and mangoes"
 
 [author]
   name = "Parth Deshmukh"
-  # image = "img/author.jpg"
+  image = "img/author.jpg"
   headline = "Lifelong learner"
   bio = "Mathematics, origami, and coffee nerd."
   links = [
