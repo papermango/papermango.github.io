@@ -1,8 +1,8 @@
 ---
-title: "The tent map part 1: implementation"
+title: "The tent map: implementation"
 date: 2023-06-13T14:57:58-05:00
 summary: Entering the world of chaotic systems, in four lines of code
-draft: true
+draft: false
 
 categories:
 - Experiments
@@ -13,6 +13,11 @@ tags:
 - Jupyter
 ---
 {{< katex >}}
+
+
+## Epilogue
+
+This was written way back in June 2023, fifteen months before I write this now. I do not plan to finish this blog; that being said, I've decided it's better to have it up in its incomplete state than stuck in the drafts forever. Feel free to give it a read!
 
 ## Background
 

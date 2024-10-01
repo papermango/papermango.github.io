@@ -25,10 +25,11 @@
   pageRef = "about"
   weight = 5
 
-[[main]]
-  name = "Talks"
-  pageRef = "talks"
-  weight = 20  
+# don't want MATRIX stuff on my website anymore
+# [[main]]
+#   name = "Talks"
+#   pageRef = "talks"
+#   weight = 20  
 
 # uncomment later
 # categories are useful but imo make more sense as footer content
