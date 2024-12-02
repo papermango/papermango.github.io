@@ -13,7 +13,7 @@ title = "Papers and mangoes"
   dateFormat = "2 January 2006"
   rtl = false
 
-[author]
+[params.author]
   name = "Parth Deshmukh"
   image = "img/author.jpg"
   headline = "Generalized nerd"
