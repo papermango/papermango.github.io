@@ -1,5 +1,0 @@
-{{ if .Get 2 }}
-{{ cond (.Get 0) (.Get 1 | mul 1.6 | math.Round) (.Get 1) }}-{{ cond (.Get 0) (.Get 2 | mul 1.6 | math.Round) (.Get 2) }}mm{{- "" -}}
-{{ else }}
-{{ cond (.Get 0) (.Get 1 | mul 1.6 | math.Round) (.Get 1) }}mm{{- "" -}}
-{{ end }}
