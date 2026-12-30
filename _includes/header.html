@@ -3,8 +3,15 @@
     <nav>
         <p>
             <a href="{{ '/' | relative_url }}">Home</a>
+            <a href="{{ site.Projects | relative_url }}">Projects</a>
             {% for link in site.links %}
-                <a href="{{ site.url }}{{ link[1] }}">{{ link[0] }}</a>
+                {% assign http_prefix = link[1] | slice: 0, 7 %}
+                {% assign https_prefix = link[1] | slice: 0, 8 %}
+                {% if http_prefix == 'http://' or https_prefix == 'https://' %}
+                    <a href="{{ link[1] }}">{{ link[0] }}</a>
+                {% else %}
+                    <a href="{{ site.url }}{{ link[1] }}">{{ link[0] }}</a>
+                {% endif %}
             {% endfor %}
             {% for link in site.special_links %}
                 <a href="{{ link[1] }}">[{{ link[0] }}]</a>
