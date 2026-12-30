@@ -4,6 +4,6 @@ title: Projects
 permalink: /projects/
 ---
 
-# Projects
+# My projects
 
 [QStack](https://github.com/papermango/qstack) - a Codex and OpenCode plugin for incremental feature development and prototyping

@@ -4,15 +4,8 @@ title: About
 permalink: /about/
 ---
 
-This is the base Jekyll theme. You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](https://jekyllrb.com/)
+I develop on Salesforce with [Aleysian](https://aleysian.com) as a technical consultant. Send me a connection request on [LinkedIn](https://www.linkedin.com/in/parth-deshmukh-a70634184/) if you'd like to discuss Salesforce, Apex, or anything related!
 
-You can find the source code for Minima at GitHub:
-[jekyll][jekyll-organization] /
-[minima](https://github.com/jekyll/minima)
+In college, I studied mathematics at UIUC, serving as the vice president of MATRIX and one of the brewers at UIUC coffee club. I interned Summer 2023 at the [CERL](https://www.erdc.usace.army.mil/Locations/CERL/) with the Operational Water team, using data science and machine learning to study the relationship between water price and regional factors. My mathematical interests are in *structure* and *substructure*, and their mathematical implications. To this end, my main academic interests lie in commutative algebra and Ramsey theory, and I'm currently exploring category theory.
 
-You can find the source code for Jekyll at GitHub:
-[jekyll][jekyll-organization] /
-[jekyll](https://github.com/jekyll/jekyll)
-
-
-[jekyll-organization]: https://github.com/jekyll
+Outside of math, I'm a huge coffee nerd and will occasionally put up coffee-focused blogs. I'm getting into architectural and street photography as well.
